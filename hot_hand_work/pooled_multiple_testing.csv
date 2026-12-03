@@ -1,0 +1,25 @@
+null,context,p,BH_q,Bonferroni_p
+season,Within: 1 to 2 (two-shot),0.0002741289672835993,0.006579095214806383,0.006579095214806383
+season,Between trips,0.886,1.0,1.0
+season,Within: all,0.002,0.024,0.048
+season,Within: 1 to 2 (three-shot),0.244,0.5856,1.0
+season,Within: 2 to 3,0.908,1.0,1.0
+season,0-2 min,0.384,0.8378181818181819,1.0
+season,2-5 min,0.56,1.0,1.0
+season,5-10 min,0.68,1.0,1.0
+season,10+ min,0.462,0.924,1.0
+season,2-shot streak (same game),0.178,0.5856,1.0
+season,3-shot streak (same game),0.816,1.0,1.0
+season,Within two-shot minus between,0.028,0.168,0.672
+game,Within: 1 to 2 (two-shot),0.7097187823613053,1.0,1.0
+game,Between trips,0.01,0.08,0.24
+game,Within: all,0.79,1.0,1.0
+game,Within: 1 to 2 (three-shot),1.0,1.0,1.0
+game,Within: 2 to 3,0.208,0.5856,1.0
+game,0-2 min,0.942,1.0,1.0
+game,2-5 min,0.978,1.0,1.0
+game,5-10 min,0.834,1.0,1.0
+game,10+ min,0.128,0.512,1.0
+game,2-shot streak (same game),0.232,0.5856,1.0
+game,3-shot streak (same game),0.938,1.0,1.0
+game,Within two-shot minus between,0.038,0.18239999999999998,0.9119999999999999
